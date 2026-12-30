@@ -1,0 +1,6 @@
+{
+  "name": "SORRYFLIX",
+  "description": "A personal, cinematic apology streaming experience crafted with handmade films, interactive 3D botanical artwork, animated letters, and behind-the-scenes moments — made by baggo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
